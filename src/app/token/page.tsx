@@ -26,7 +26,14 @@ export default function TokenPage() {
       
       <div className={`token-page ${isLoaded ? 'loaded' : 'loading'} ${!isMobile ? (sidebarCollapsed ? 'sidebar-collapsed' : 'sidebar-expanded') : ''}`}>
         <div className="token-container">
-          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+          <Amendments
+            items={[
+              AMENDMENT_TEXT.noDividends,
+              AMENDMENT_TEXT.noOffer,
+              AMENDMENT_TEXT.noTrading,
+              "Bitcoin Art isn't regulated by any EU or UK regulator and isn't a securities platform.",
+            ]}
+          />
           {/* Hero Section */}
           <section className="token-hero">
             <h1><span style={{color: '#ffffff'}}>The</span> <span style={{color: '#8b5cf6'}}>Bitcoin Art</span> <span style={{color: '#ffffff'}}>Token</span></h1>
@@ -98,8 +105,8 @@ export default function TokenPage() {
                   subject to platform performance and market conditions
                 </li>
                 <li>
-                  <strong>Regulatory Compliance:</strong> All token operations comply with 
-                  applicable regulations and may be subject to geographic restrictions
+                  <del><strong>Regulatory Compliance:</strong> All token operations comply with 
+                  applicable regulations and may be subject to geographic restrictions</del> <AmendmentMark n={4} />
                 </li>
                 <li>
                   <strong>Platform Risk:</strong> Token value and utility depend on the 
