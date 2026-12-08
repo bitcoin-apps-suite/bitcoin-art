@@ -8,6 +8,7 @@ import TopMenuBar from '@/components/TopMenuBar';
 import DevSidebar from '@/components/DevSidebar';
 import AppHeader from '@/components/AppHeader';
 import Dock from '@/components/Dock';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 export default function TokenPage() {
   const isMobile = useIsMobile();
@@ -25,11 +26,12 @@ export default function TokenPage() {
       
       <div className={`token-page ${isLoaded ? 'loaded' : 'loading'} ${!isMobile ? (sidebarCollapsed ? 'sidebar-collapsed' : 'sidebar-expanded') : ''}`}>
         <div className="token-container">
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
           {/* Hero Section */}
           <section className="token-hero">
             <h1><span style={{color: '#ffffff'}}>The</span> <span style={{color: '#8b5cf6'}}>Bitcoin Art</span> <span style={{color: '#ffffff'}}>Token</span></h1>
             <p className="token-tagline">
-              Create, collect, and trade digital art while earning revenue shares
+              <del>Create, collect, and trade digital art while earning revenue shares</del> <AmendmentMark n={1} />
             </p>
             <div className="token-badge">$BART</div>
           </section>
@@ -39,8 +41,8 @@ export default function TokenPage() {
             <h2>Our Digital Art Philosophy</h2>
             <div className="philosophy-content">
               <p>
-                Bitcoin Art is revolutionizing the digital art space by creating a comprehensive ecosystem where artists, 
-                collectors, and investors can participate in the value creation of digital artworks through blockchain technology.
+                <del>Bitcoin Art is revolutionizing the digital art space by creating a comprehensive ecosystem where artists, 
+                collectors, and investors can participate in the value creation of digital artworks through blockchain technology.</del> <AmendmentMark n={2} />
               </p>
               <p>
                 The $BART token represents our approach to creating a sustainable economic model that 
@@ -57,7 +59,7 @@ export default function TokenPage() {
                 </div>
                 <div className="point">
                   <h3>Community Driven</h3>
-                  <p>Governance rights and platform revenue sharing</p>
+                  <p><del>Governance rights and platform revenue sharing</del> <AmendmentMark n={1} /></p>
                 </div>
               </div>
             </div>
@@ -70,8 +72,8 @@ export default function TokenPage() {
               <h3>How It Works</h3>
               <ul>
                 <li>
-                  <strong>Art Revenue Sharing:</strong> Token holders receive dividends from 
-                  platform fees, NFT sales commissions, and marketplace transactions
+                  <del><strong>Art Revenue Sharing:</strong> Token holders receive dividends from 
+                  platform fees, NFT sales commissions, and marketplace transactions</del> <AmendmentMark n={1} />
                 </li>
                 <li>
                   <strong>Artist Rewards:</strong> Artists earn tokens through platform 
@@ -125,8 +127,8 @@ export default function TokenPage() {
                     <p className="price">2.5% fee</p>
                   </div>
                   <div className="stream featured">
-                    <h4>Art Shares</h4>
-                    <p>Fractional ownership trading</p>
+                    <del><h4>Art Shares</h4>
+                    <p>Fractional ownership trading</p></del> <AmendmentMark n={3} />
                     <p className="price">1.5% fee</p>
                   </div>
                   <div className="stream">
@@ -168,7 +170,7 @@ export default function TokenPage() {
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
-                    <span>Dividends to $BART holders</span>
+                    <del><span>Dividends to $BART holders</span></del> <AmendmentMark n={1} />
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
@@ -176,8 +178,8 @@ export default function TokenPage() {
                   </div>
                 </div>
                 <p style={{textAlign: 'center', marginTop: '20px', fontSize: '14px', color: 'rgba(255, 255, 255, 0.6)'}}>
-                  The Bitcoin Art platform enables creators to tokenize, sell shares, and trade their work,
-                  generating platform fees that contribute to the ecosystem&apos;s sustainability.
+                  <del>The Bitcoin Art platform enables creators to tokenize, sell shares, and trade their work,
+                  generating platform fees that contribute to the ecosystem&apos;s sustainability.</del> <AmendmentMark n={1} />
                 </p>
               </div>
             </div>
@@ -254,19 +256,19 @@ export default function TokenPage() {
             <h2>Legal & Regulatory Notice</h2>
             <div className="legal-content">
               <p>
-                <strong>Revenue Sharing Model:</strong> The $BART token is designed to enable revenue 
+                <del><strong>Revenue Sharing Model:</strong> The $BART token is designed to enable revenue 
                 sharing with contributors through dividend distributions. Token holders may receive dividends 
-                based on platform revenues from art sales, commissions, and marketplace fees.
+                based on platform revenues from art sales, commissions, and marketplace fees.</del> <AmendmentMark n={1} />
               </p>
               <p>
-                <strong>Trading & Liquidity:</strong> The $BART token is intended to be freely tradable 
+                <del><strong>Trading & Liquidity:</strong> The $BART token is intended to be freely tradable 
                 on the Bitcoin Art Exchange and associated platforms. We encourage an active secondary 
-                market to provide liquidity and price discovery for contributors&apos; work.
+                market to provide liquidity and price discovery for contributors&apos; work.</del> <AmendmentMark n={3} />
               </p>
               <p>
-                <strong>Art Tokenization:</strong> The Bitcoin Art platform enables artists to tokenize 
+                <del><strong>Art Tokenization:</strong> The Bitcoin Art platform enables artists to tokenize 
                 their individual artworks and issue dividend-bearing shares, creating new opportunities 
-                for art investment and ownership.
+                for art investment and ownership.</del> <AmendmentMark n={1} />
               </p>
               <p>
                 By participating in the token ecosystem, you acknowledge that token allocation may vary, 
